@@ -1,0 +1,11 @@
+ManifestFileVersion: 0
+CRC: 731352629
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: model
+      Dependencies:
+        Dependency_0: head
+    Info_1:
+      Name: head
+      Dependencies: {}

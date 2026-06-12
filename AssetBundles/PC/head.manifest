@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 3067409591
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 5732623d4be8e85b6f6bf3c6605638c7
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b90360021f95c293bf3f1bef88434a62
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 5732623d4be8e85b6f6bf3c6605638c7
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Art/UI/Role/zhujiemian_13.png
+- Assets/Resources/UI/New Material.mat
+- Assets/Art/UI/Role/23_11100001.png
+Dependencies: []
